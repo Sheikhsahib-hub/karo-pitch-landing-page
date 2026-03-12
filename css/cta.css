@@ -1,0 +1,10 @@
+/* cta.css */
+#cta { background: var(--black); text-align: center; padding: 120px 32px; position: relative; overflow: hidden; }
+#cta::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 800px; height: 800px; border-radius: 50%; background: radial-gradient(circle, rgba(232,24,12,0.12) 0%, transparent 60%); pointer-events: none; }
+#cta::after { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: repeating-linear-gradient(-45deg, rgba(255,255,255,0.01) 0px, rgba(255,255,255,0.01) 1px, transparent 1px, transparent 20px); }
+.cta-inner { position: relative; z-index: 2; }
+.cta-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--red-soft); border: 1px solid var(--border-red); color: var(--red); padding: 6px 16px; border-radius: 100px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 24px; }
+.cta-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.trust-pills { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 38px; }
+.tp { display: flex; align-items: center; gap: 6px; font-size: 0.78rem; color: var(--white-60); }
+.tp-check { width: 16px; height: 16px; border-radius: 50%; background: var(--red-soft); border: 1px solid var(--border-red); display: flex; align-items: center; justify-content: center; color: var(--red); font-size: 0.58rem; flex-shrink: 0; font-weight: 900; }

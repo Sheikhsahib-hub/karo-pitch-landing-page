@@ -1,0 +1,23 @@
+/* startups.css */
+#startups { background: var(--black-2); }
+.startups-top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 0; }
+.startups-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin-top: 48px; }
+.sc { background: var(--black-3); border: 1px solid var(--border); border-radius: var(--radius-lg); overflow: hidden; display: flex; flex-direction: column; transition: border-color 0.25s, transform 0.25s; }
+.sc:hover { border-color: rgba(232,24,12,0.4); transform: translateY(-6px); }
+.sc-img { width: 100%; height: 160px; display: flex; align-items: center; justify-content: center; border-bottom: 1px solid var(--border); font-size: 2.5rem; }
+.sc-img-1 { background: linear-gradient(135deg, #1a1a1a, #2d1a1a); }
+.sc-img-2 { background: linear-gradient(135deg, #1a1a1a, #1a2d1a); }
+.sc-img-3 { background: linear-gradient(135deg, #1a1a1a, #1a1a2d); }
+.sc-body { padding: 20px; flex: 1; display: flex; flex-direction: column; }
+.sc-top { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+.sc-logo { width: 38px; height: 38px; border-radius: 10px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.9rem; color: #fff; }
+.sl-1 { background: linear-gradient(135deg, #E8180C, #FF5A4E); }
+.sl-2 { background: linear-gradient(135deg, #1E7A1E, #2ECC71); }
+.sl-3 { background: linear-gradient(135deg, #1A1AC8, #4E4EFF); }
+.sc-name { font-weight: 700; font-size: 0.95rem; }
+.sc-cat { background: var(--red-soft); border: 1px solid var(--border-red); color: var(--red); padding: 2px 8px; border-radius: 100px; font-size: 0.67rem; font-weight: 600; display: inline-block; margin-top: 3px; }
+.sc-desc { font-size: 0.83rem; color: var(--white-60); line-height: 1.65; flex: 1; margin-bottom: 16px; }
+.sc-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 14px; border-top: 1px solid var(--border); }
+.sc-raised { font-weight: 700; font-size: 0.88rem; color: var(--white); }
+.sc-raised span { color: var(--red); }
+.sc-city { font-size: 0.73rem; color: var(--white-60); }

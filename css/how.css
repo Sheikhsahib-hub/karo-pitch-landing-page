@@ -1,0 +1,13 @@
+/* how.css */
+#how { background: var(--black); }
+#how::before { content: ''; position: absolute; top: -200px; right: -100px; width: 600px; height: 600px; border-radius: 50%; background: radial-gradient(circle, rgba(232,24,12,0.08) 0%, transparent 65%); pointer-events: none; }
+.how-header { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: end; margin-bottom: 56px; }
+.steps-row { display: grid; grid-template-columns: repeat(4,1fr); position: relative; }
+.steps-row::before { content: ''; position: absolute; top: 36px; left: 12%; right: 12%; height: 1px; background: linear-gradient(90deg, transparent, var(--border), var(--red), var(--border), transparent); z-index: 0; }
+.step-card { position: relative; z-index: 1; padding: 24px 18px; text-align: center; }
+.step-num-circle { width: 72px; height: 72px; border-radius: 50%; background: var(--black-3); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; font-size: 1.6rem; position: relative; transition: border-color 0.25s, background 0.25s, transform 0.25s; }
+.step-num-circle::after { content: attr(data-n); position: absolute; top: -6px; right: -6px; width: 20px; height: 20px; border-radius: 50%; background: var(--red); font-size: 0.62rem; font-weight: 800; display: flex; align-items: center; justify-content: center; color: var(--white); }
+.step-card:hover .step-num-circle { border-color: var(--red); background: var(--red-soft); transform: translateY(-5px); }
+.step-card h3 { font-weight: 700; font-size: 0.9rem; margin-bottom: 8px; letter-spacing: -0.01em; }
+.step-card p { font-size: 0.8rem; color: var(--white-60); line-height: 1.6; }
+.step-tag { display: inline-block; background: var(--red-soft); border: 1px solid var(--border-red); color: var(--red); padding: 2px 8px; border-radius: 100px; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.07em; text-transform: uppercase; margin-top: 10px; }

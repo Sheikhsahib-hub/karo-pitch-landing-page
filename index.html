@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KaroPitch — Pitch Your Startup to India's Top Investors</title>
+  <meta name="description" content="KaroPitch connects early-stage founders from Tier-2 and Tier-3 cities with India's top investors. Apply to pitch your startup today."/>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap" rel="stylesheet" />
+
+  <!-- CSS Files (load order matters) -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/marquee.css" />
+  <link rel="stylesheet" href="css/about.css" />
+  <link rel="stylesheet" href="css/how.css" />
+  <link rel="stylesheet" href="css/apply.css" />
+  <link rel="stylesheet" href="css/investors.css" />
+  <link rel="stylesheet" href="css/startups.css" />
+  <link rel="stylesheet" href="css/karostartup.css" />
+  <link rel="stylesheet" href="css/team.css" />
+  <link rel="stylesheet" href="css/cta.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  NAVIGATION                              ║
+       ╚══════════════════════════════════════════╝ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+
+      <div class="logo-box">
+        <div class="logo-icon">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="8" fill="#E8180C"/>
+            <path d="M10 10 L18 18 L10 26" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 10 L26 18 L18 26" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+          </svg>
+        </div>
+        <span class="logo-text">KARO<span>PITCH</span></span>
+      </div>
+
+      <div class="nav-search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+        </svg>
+        Search startups, investors, stories...
+      </div>
+
+      <ul class="nav-links-row">
+        <li><a href="#about">About</a></li>
+        <li><a href="#how">Process</a></li>
+        <li><a href="#investors">Investors</a></li>
+        <li><a href="#startups">Startups</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <div class="nav-explore">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="7"/>
+            <rect x="14" y="3" width="7" height="7"/>
+            <rect x="14" y="14" width="7" height="7"/>
+            <rect x="3" y="14" width="7" height="7"/>
+          </svg>
+          Explore
+        </div>
+        <a href="#cta" class="nav-apply-btn">Apply to Pitch</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#about"     onclick="closeMobileMenu()">About</a></li>
+        <li><a href="#how"       onclick="closeMobileMenu()">How It Works</a></li>
+        <li><a href="#investors" onclick="closeMobileMenu()">Investors</a></li>
+        <li><a href="#startups"  onclick="closeMobileMenu()">Startups</a></li>
+        <li><a href="#cta" class="mobile-cta" onclick="closeMobileMenu()">Apply to Pitch →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  HERO SECTION                            ║
+       ╚══════════════════════════════════════════╝ -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-bg-glow"></div>
+
+    <div class="hero-layout">
+
+      <!-- Left -->
+      <div class="hero-left">
+        <div class="hero-tag">
+          <span class="tag-dot"></span>
+          Season 2 · Now Accepting Applications
+        </div>
+
+        <h1 class="hero-title">
+          Pitch Your Startup<br/>
+          to <span class="red">India's</span><br/>
+          <span class="outline-text">Top Investors</span>
+        </h1>
+
+        <p class="hero-sub">
+          KaroPitch bridges the gap between brilliant early-stage founders
+          from Tier-2 and Tier-3 cities and the investors ready to back
+          the next big idea from Bharat.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#cta" class="btn-red">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+            Apply to Pitch
+          </a>
+          <a href="#startups" class="btn-border">Explore Startups →</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hs">
+            <div class="hs-n">200<span>+</span></div>
+            <div class="hs-l">Startups Pitched</div>
+          </div>
+          <div class="hs">
+            <div class="hs-n">₹40<span>Cr+</span></div>
+            <div class="hs-l">Funding Raised</div>
+          </div>
+          <div class="hs">
+            <div class="hs-n">50<span>+</span></div>
+            <div class="hs-l">Active Investors</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right — Live Pitch Card -->
+      <div class="hero-right">
+        <div class="fbadge fbadge-1">🏆 Shortlisted by KaroPitch</div>
+        <div class="pitch-app-card">
+          <div class="pac-header">
+            <div class="pac-header-title">KaroPitch · Live Session</div>
+            <div class="pac-live">LIVE NOW</div>
+          </div>
+          <div class="pac-body">
+            <div class="pac-startup-row">
+              <div class="pac-logo">G</div>
+              <div>
+                <div class="pac-startup-name">GreenKart</div>
+                <div class="pac-startup-city">📍 Jaipur, Rajasthan</div>
+              </div>
+              <div class="pac-badge">AgriTech</div>
+            </div>
+            <p class="pac-desc">Hyperlocal agri-marketplace connecting 12,000+ farmers directly to urban consumers — eliminating 4 middlemen &amp; increasing farmer income 38%.</p>
+            <div class="pac-metrics">
+              <div class="pm"><div class="pm-v">₹80L</div><div class="pm-k">Raising</div></div>
+              <div class="pm"><div class="pm-v">3.2x</div><div class="pm-k">MoM</div></div>
+              <div class="pm"><div class="pm-v">12K</div><div class="pm-k">Farmers</div></div>
+            </div>
+            <div class="pac-progress-label"><span>Investor Interest</span><span>75%</span></div>
+            <div class="pac-progress-bar"><div class="pac-fill"></div></div>
+            <div class="pac-inv">
+              <div class="pac-av-group">
+                <div class="pac-av pac-av-1">R</div>
+                <div class="pac-av pac-av-2">P</div>
+                <div class="pac-av pac-av-3">K</div>
+              </div>
+              <span>8 investors watching right now</span>
+            </div>
+          </div>
+        </div>
+        <div class="fbadge fbadge-2">✅ ₹1.2 Cr Funded!</div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  MARQUEE TICKER                          ║
+       ╚══════════════════════════════════════════╝ -->
+  <div class="marquee">
+    <div class="mtrack">
+      <span class="mitem">D2C Brands<span class="msep">✦</span></span>
+      <span class="mitem">SaaS Startups<span class="msep">✦</span></span>
+      <span class="mitem">Bharat Founders<span class="msep">✦</span></span>
+      <span class="mitem">MSME Growth<span class="msep">✦</span></span>
+      <span class="mitem">Angel Network<span class="msep">✦</span></span>
+      <span class="mitem">Tier-2 Cities<span class="msep">✦</span></span>
+      <span class="mitem">Pre-Seed Funding<span class="msep">✦</span></span>
+      <span class="mitem">Consumer Tech<span class="msep">✦</span></span>
+      <span class="mitem">D2C Brands<span class="msep">✦</span></span>
+      <span class="mitem">SaaS Startups<span class="msep">✦</span></span>
+      <span class="mitem">Bharat Founders<span class="msep">✦</span></span>
+      <span class="mitem">MSME Growth<span class="msep">✦</span></span>
+      <span class="mitem">Angel Network<span class="msep">✦</span></span>
+      <span class="mitem">Tier-2 Cities<span class="msep">✦</span></span>
+      <span class="mitem">Pre-Seed Funding<span class="msep">✦</span></span>
+      <span class="mitem">Consumer Tech<span class="msep">✦</span></span>
+    </div>
+  </div>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  ABOUT                                   ║
+       ╚══════════════════════════════════════════╝ -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about-layout">
+        <div class="about-content rv">
+          <div class="eyebrow">// About KaroPitch</div>
+          <h2 class="stitle">The Funding Gap Is <span>Real.</span><br/><em>We're Closing It.</em></h2>
+          <div class="about-quote">
+            "Most of India's startup support — mentors, VCs, accelerators — lives in 3 metro
+            cities. Thousands of great founders from the rest of Bharat never even get a seat
+            in the room."
+          </div>
+          <p>KaroPitch was born to change that. Built on the reach and credibility of
+            KaroStartup, we connect <strong>early-stage founders from every corner of
+            India</strong> with investors, mentors, and the visibility they deserve.</p>
+          <p>Whether you're building from Jaipur, Nagpur, Coimbatore, or Patna — if your idea
+            solves a real problem, we'll help you find the room where funding decisions are made.</p>
+          <a href="#cta" class="btn-red" style="display:inline-flex; margin-top:28px;">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+            Start Your Application
+          </a>
+        </div>
+        <div class="about-visual-grid rv d2">
+          <div class="av-card"><div class="av-icon">📍</div><div class="av-num">28<span>+</span></div><div class="av-label">States Represented</div></div>
+          <div class="av-card"><div class="av-icon">🤝</div><div class="av-num">50<span>+</span></div><div class="av-label">Active Investors</div></div>
+          <div class="av-card"><div class="av-icon">🚀</div><div class="av-num">200<span>+</span></div><div class="av-label">Startups Pitched</div></div>
+          <div class="av-card"><div class="av-icon">💰</div><div class="av-num">₹40<span>Cr+</span></div><div class="av-label">Capital Mobilised</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <hr class="sec-divider"/>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  HOW IT WORKS                            ║
+       ╚══════════════════════════════════════════╝ -->
+  <section id="how">
+    <div class="wrap">
+      <div class="how-header">
+        <div class="rv">
+          <div class="eyebrow">// How It Works</div>
+          <h2 class="stitle">4 Steps to<br/><span>Your Funding</span></h2>
+        </div>
+        <div class="rv d1">
+          <p class="ssub">A transparent, founder-first process. No gatekeeping. No geography bias. Just a fair shot at the capital and mentorship you need to grow.</p>
+          <a href="#cta" class="btn-red" style="display:inline-flex; margin-top:24px; gap:8px;">Apply Now →</a>
+        </div>
+      </div>
+      <div class="steps-row rv d2">
+        <div class="step-card">
+          <div class="step-num-circle" data-n="1">📋</div>
+          <h3>Apply with Your Pitch Deck</h3>
+          <p>Submit your startup details and deck via our simple portal. No paywalls, no complex forms.</p>
+          <span class="step-tag">START HERE</span>
+        </div>
+        <div class="step-card">
+          <div class="step-num-circle" data-n="2">🔍</div>
+          <h3>Get Shortlisted by KaroStartup</h3>
+          <p>Our team personally reviews every application. Shortlisted founders get pitch coaching.</p>
+          <span class="step-tag">REVIEWED</span>
+        </div>
+        <div class="step-card">
+          <div class="step-num-circle" data-n="3">🎤</div>
+          <h3>Pitch Live to Investors</h3>
+          <p>Present to vetted angel investors, VCs, and family offices in a structured live session.</p>
+          <span class="step-tag">PITCH DAY</span>
+        </div>
+        <div class="step-card">
+          <div class="step-num-circle" data-n="4">📈</div>
+          <h3>Raise Funding & Scale</h3>
+          <p>Close deals, get mentorship, and gain visibility across KaroStartup's 500K+ ecosystem.</p>
+          <span class="step-tag">FUNDED</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <hr class="sec-divider"/>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  WHO CAN APPLY                           ║
+       ╚══════════════════════════════════════════╝ -->
+  <section id="apply">
+    <div class="wrap">
+      <div class="apply-top">
+        <div class="rv">
+          <div class="eyebrow">// Who Can Apply</div>
+          <h2 class="stitle">Built for Every Kind of<br/><span>Indian Founder</span></h2>
+        </div>
+        <div class="rv d1">
+          <p class="ssub">Bootstrapped or pre-seed, metro or Tier-3 — if you're building something real, KaroPitch is your platform. We judge traction, not pedigree.</p>
+        </div>
+      </div>
+      <div class="apply-grid">
+        <div class="ap-card rv d1"><div class="ap-icon">🛍️</div><div><h3>D2C Brands</h3><p>Consumer brands selling direct — beauty, fashion, food, lifestyle. Show us your unit economics.</p></div></div>
+        <div class="ap-card rv d2"><div class="ap-icon">📱</div><div><h3>Consumer Startups</h3><p>Apps and platforms targeting India's 700M+ internet users. Traction matters here.</p></div></div>
+        <div class="ap-card rv d3"><div class="ap-icon">🏭</div><div><h3>MSMEs</h3><p>Small and medium businesses ready to scale with smart capital and mentorship.</p></div></div>
+        <div class="ap-card rv d1"><div class="ap-icon">💻</div><div><h3>SaaS Startups</h3><p>B2B or B2C software solving real problems. Show us your MRR and why your market is massive.</p></div></div>
+        <div class="ap-card rv d2"><div class="ap-icon">⚙️</div><div><h3>Manufacturing</h3><p>Deep-tech, hardware, or traditional manufacturing looking to modernise or attract growth capital.</p></div></div>
+        <div class="ap-card rv d3"><div class="ap-icon">🇮🇳</div><div><h3>Bharat-Focused</h3><p>Agri-tech, rural fintech, vernacular platforms — the most underinvested opportunity in the world.</p></div></div>
+      </div>
+    </div>
+  </section>
+  <hr class="sec-divider"/>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  INVESTORS                               ║
+       ╚══════════════════════════════════════════╝ -->
+  <section id="investors">
+    <div class="inv-bg-glow"></div>
+    <div class="wrap">
+      <div class="inv-layout">
+        <div class="inv-sticky rv">
+          <div class="eyebrow">// Investor Network</div>
+          <h2 class="stitle">Meet Investors Looking for the <span>Next Big Startup</span></h2>
+          <p class="ssub" style="margin-bottom:28px;">Our curated community includes angels, micro-VCs, corporate funds, and family offices — all actively scouting India's next breakout founder.</p>
+          <a href="#cta" class="btn-border" style="display:inline-flex;">Become an Investor Partner →</a>
+        </div>
+        <div class="inv-list">
+          <div class="inv-card rv d1">
+            <div class="inv-photo">🧑‍💼</div>
+            <div><div class="inv-name">Ankit Mehra</div><div class="inv-role">Angel Investor · Ex-Flipkart · Mumbai</div><div class="inv-chips"><span class="inv-chip">D2C</span><span class="inv-chip">Consumer Tech</span><span class="inv-chip">Pre-Seed</span></div></div>
+          </div>
+          <div class="inv-card rv d2">
+            <div class="inv-photo">👩‍💼</div>
+            <div><div class="inv-name">Priya Kapoor</div><div class="inv-role">Founding Partner · Bharat Ventures · Delhi</div><div class="inv-chips"><span class="inv-chip">Agri-Tech</span><span class="inv-chip">Bharat</span><span class="inv-chip">Seed Stage</span></div></div>
+          </div>
+          <div class="inv-card rv d3">
+            <div class="inv-photo">👨‍💻</div>
+            <div><div class="inv-name">Rajan Verma</div><div class="inv-role">Family Office · Verma Capital · Mumbai</div><div class="inv-chips"><span class="inv-chip">SaaS</span><span class="inv-chip">Manufacturing</span><span class="inv-chip">Series A</span></div></div>
+          </div>
+          <div class="inv-card rv d2">
+            <div class="inv-photo">👩‍🔬</div>
+            <div><div class="inv-name">Simran Batra</div><div class="inv-role">Partner · GreenSeed Fund · Bengaluru</div><div class="inv-chips"><span class="inv-chip">CleanTech</span><span class="inv-chip">Sustainability</span><span class="inv-chip">Early Stage</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <hr class="sec-divider"/>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  FEATURED STARTUPS                       ║
+       ╚══════════════════════════════════════════╝ -->
+  <section id="startups">
+    <div class="wrap">
+      <div class="startups-header rv">
+        <div>
+          <div class="eyebrow">// Featured Startups</div>
+          <h2 class="stitle">Pitched. <span>Raised.</span> Scaled.</h2>
+        </div>
+        <a href="#" class="btn-border">View All Startups →</a>
+      </div>
+      <div class="startups-grid">
+        <div class="sc rv d1">
+          <div class="sc-img sc-img-1">🌾</div>
+          <div class="sc-body">
+            <div class="sc-top"><div class="sc-logo sl-1">G</div><div><div class="sc-name">GreenKart</div><span class="sc-cat">Agri-Tech · Bharat</span></div></div>
+            <p class="sc-desc">Connecting 12,000+ farmers in Rajasthan directly to urban consumers — increasing farmer income by 38% while cutting consumer prices.</p>
+            <div class="sc-footer"><div class="sc-raised">Raised <span>₹1.2 Cr</span></div><div class="sc-city">📍 Jaipur, RJ</div></div>
+          </div>
+        </div>
+        <div class="sc rv d2">
+          <div class="sc-img sc-img-2">⚖️</div>
+          <div class="sc-body">
+            <div class="sc-top"><div class="sc-logo sl-2">N</div><div><div class="sc-name">NyayaTech</div><span class="sc-cat">LegalTech · SaaS</span></div></div>
+            <p class="sc-desc">AI-powered legal docs for MSMEs in vernacular languages — making compliance 10x more affordable for small businesses across Bharat.</p>
+            <div class="sc-footer"><div class="sc-raised">Raised <span>₹75L</span></div><div class="sc-city">📍 Nagpur, MH</div></div>
+          </div>
+        </div>
+        <div class="sc rv d3">
+          <div class="sc-img sc-img-3">🪡</div>
+          <div class="sc-body">
+            <div class="sc-top"><div class="sc-logo sl-3">V</div><div><div class="sc-name">VastraLocal</div><span class="sc-cat">D2C · Fashion</span></div></div>
+            <p class="sc-desc">Curated handloom &amp; textile artisan platform — generating ₹18L MRR within 8 months while preserving India's craftsmanship globally.</p>
+            <div class="sc-footer"><div class="sc-raised">Raised <span>₹2.5 Cr</span></div><div class="sc-city">📍 Varanasi, UP</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <hr class="sec-divider"/>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  ABOUT KAROSTARTUP                       ║
+       ╚══════════════════════════════════════════╝ -->
+  <section id="karostartup">
+    <div class="wrap">
+      <div class="ks-layout">
+        <div class="rv">
+          <div class="ks-brand-row">
+            <div class="ks-logo-box">
+              <div class="ks-logo-icon"><svg viewBox="0 0 20 20" fill="none"><path d="M4 4 L10 10 L4 16" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 4 L16 10 L10 16" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/></svg></div>
+              KARO<span>STARTUP</span>
+            </div>
+            <div class="ks-divider"></div>
+            <div class="ks-tag">The Platform Behind KaroPitch</div>
+          </div>
+          <div class="eyebrow">// About KaroStartup</div>
+          <h2 class="stitle">India's Largest Startup <span>Storytelling</span> Platform</h2>
+          <p class="ssub" style="margin-bottom:0;">KaroStartup has spent years building one of India's most trusted founder communities — sharing business journeys that inspire millions across every state.</p>
+          <div class="ks-feats">
+            <div class="kf"><div class="kf-ico">📖</div><div><h4>Thousands of Founder Stories</h4><p>Deep-dive case studies and startup journeys read by entrepreneurs nationwide every day.</p></div></div>
+            <div class="kf"><div class="kf-ico">👥</div><div><h4>500K+ Active Community</h4><p>Founders, investors, and mentors actively helping each other build and scale businesses.</p></div></div>
+            <div class="kf"><div class="kf-ico">🌍</div><div><h4>Pan-India Presence</h4><p>Rooted in Bharat — amplifying voices from every state, language, and background.</p></div></div>
+          </div>
+        </div>
+        <div class="ks-num-grid rv d2">
+          <div class="kn"><div class="kn-n">5K<span>+</span></div><div class="kn-l">Stories Published</div></div>
+          <div class="kn"><div class="kn-n">500<span>K+</span></div><div class="kn-l">Community Members</div></div>
+          <div class="kn"><div class="kn-n">28<span>+</span></div><div class="kn-l">States Covered</div></div>
+          <div class="kn"><div class="kn-n">4<span>Yrs</span></div><div class="kn-l">Building for Bharat</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <hr class="sec-divider"/>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  TEAM                                    ║
+       ╚══════════════════════════════════════════╝ -->
+  <section id="team">
+    <div class="wrap">
+      <div class="rv">
+        <div class="eyebrow">// Our Team</div>
+        <h2 class="stitle">The People <span>Behind</span> the Platform</h2>
+      </div>
+      <div class="team-grid">
+        <div class="team-card rv d1"><div class="team-photo team-photo-1">👨‍💻</div><div class="team-info"><div class="team-name">Rahul Singh</div><div class="team-title">Founder & CEO · KaroStartup</div><div class="team-socials"><a href="#" class="tsoc">in</a><a href="#" class="tsoc">𝕏</a></div></div></div>
+        <div class="team-card rv d2"><div class="team-photo team-photo-2">👩‍💼</div><div class="team-info"><div class="team-name">Priya Verma</div><div class="team-title">Head of Partnerships</div><div class="team-socials"><a href="#" class="tsoc">in</a><a href="#" class="tsoc">𝕏</a></div></div></div>
+        <div class="team-card rv d3"><div class="team-photo team-photo-3">👨‍🎨</div><div class="team-info"><div class="team-name">Arjun Sharma</div><div class="team-title">Head of Design & Brand</div><div class="team-socials"><a href="#" class="tsoc">in</a><a href="#" class="tsoc">𝕏</a></div></div></div>
+        <div class="team-card rv d4"><div class="team-photo team-photo-4">👩‍💻</div><div class="team-info"><div class="team-name">Sneha Gupta</div><div class="team-title">Community & Investor Relations</div><div class="team-socials"><a href="#" class="tsoc">in</a><a href="#" class="tsoc">𝕏</a></div></div></div>
+      </div>
+    </div>
+  </section>
+  <hr class="sec-divider"/>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  FINAL CTA                               ║
+       ╚══════════════════════════════════════════╝ -->
+  <section id="cta">
+    <div class="cta-bg-circle"></div>
+    <div class="cta-stripes"></div>
+    <div class="wrap cta-inner rv">
+      <div class="cta-badge">
+        <svg width="12" height="12" viewBox="0 0 12 12"><circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="6" r="2" fill="currentColor"/></svg>
+        Take the Next Step — It's Free
+      </div>
+      <h2 class="stitle rv" style="max-width:700px; margin:0 auto 16px; text-align:center;">
+        Ready to Pitch Your <span>Startup</span> to India?
+      </h2>
+      <p class="ssub rv d1" style="text-align:center; margin:0 auto 44px;">
+        Your next funding conversation starts here. We personally review every application and respond within 7 working days. No gatekeepers. No geography bias.
+      </p>
+      <div class="cta-btns rv d2">
+        <a href="#" class="btn-red btn-lg">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Apply Now — It's Free
+        </a>
+        <a href="#" class="btn-border btn-lg">Partner With Us →</a>
+      </div>
+      <div class="trust-pills rv d3">
+        <div class="tp"><div class="tp-check">✓</div> Free to Apply</div>
+        <div class="tp"><div class="tp-check">✓</div> 7-Day Response</div>
+        <div class="tp"><div class="tp-check">✓</div> No Equity for Pitching</div>
+        <div class="tp"><div class="tp-check">✓</div> Open to All Indian Founders</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ╔══════════════════════════════════════════╗
+       ║  FOOTER                                  ║
+       ╚══════════════════════════════════════════╝ -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-logo-col">
+        <div class="flogo">
+          <div class="flogo-icon"><svg viewBox="0 0 20 20" fill="none"><path d="M4 4 L10 10 L4 16" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 4 L16 10 L10 16" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/></svg></div>
+          KARO<span>PITCH</span>
+        </div>
+        <p>An initiative by KaroStartup. Connecting early-stage founders from every corner of India with the investors and mentors they deserve.</p>
+        <div class="f-social">
+          <a href="#" class="fsc">in</a>
+          <a href="#" class="fsc">𝕏</a>
+          <a href="#" class="fsc">▶</a>
+          <a href="#" class="fsc">📸</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#">About KaroPitch</a></li>
+          <li><a href="#">Apply to Pitch</a></li>
+          <li><a href="#">Explore Startups</a></li>
+          <li><a href="#">Investor Network</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>KaroStartup</h4>
+        <ul>
+          <li><a href="#">Success Stories</a></li>
+          <li><a href="#">Startup News</a></li>
+          <li><a href="#">Best Brands</a></li>
+          <li><a href="#">Community</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Partner With Us</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 KaroStartup · All rights reserved.</p>
+      <div class="made-in">🇮🇳 Proudly Made for Bharat</div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

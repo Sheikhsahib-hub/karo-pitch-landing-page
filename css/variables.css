@@ -1,0 +1,33 @@
+/* ============================================
+   variables.css — Design Tokens for KaroPitch
+   ============================================ */
+:root {
+  /* Brand Colors */
+  --red:           #E8180C;
+  --red-dark:      #C01008;
+  --red-soft:      rgba(232, 24, 12, 0.08);
+  --border-red:    rgba(232, 24, 12, 0.3);
+
+  /* Backgrounds */
+  --black:         #0A0A0A;
+  --black-2:       #111111;
+  --black-3:       #181818;
+  --black-4:       #222222;
+
+  /* Text */
+  --white:         #FFFFFF;
+  --white-60:      rgba(255, 255, 255, 0.6);
+  --white-30:      rgba(255, 255, 255, 0.3);
+  --white-10:      rgba(255, 255, 255, 0.08);
+  --border:        rgba(255, 255, 255, 0.1);
+
+  /* Typography */
+  --font:          'Plus Jakarta Sans', sans-serif;
+
+  /* Layout */
+  --max-width:     1200px;
+  --radius:        16px;
+
+  /* Shadows */
+  --shadow-red:    0 6px 28px rgba(232, 24, 12, 0.35);
+}

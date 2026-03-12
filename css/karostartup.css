@@ -1,0 +1,42 @@
+/* karostartup.css */
+#karostartup { background: var(--black); }
+.ks-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.ks-brand-row { display: flex; align-items: center; gap: 12px; margin-bottom: 26px; }
+.ks-logo-box {
+  display: flex; align-items: center; gap: 8px;
+  font-weight: 800; font-size: 1.1rem; letter-spacing: 0.05em; text-transform: uppercase;
+}
+.ks-logo-icon {
+  width: 36px; height: 36px; border-radius: 10px;
+  background: var(--red);
+  display: flex; align-items: center; justify-content: center;
+}
+.ks-logo-icon svg { width: 20px; height: 20px; }
+.ks-logo-box span { color: var(--red); }
+.ks-divider { width: 1px; height: 28px; background: var(--border); margin: 0 4px; }
+.ks-tag {
+  background: rgba(232,24,12,0.08); border: 1px solid rgba(232,24,12,0.3);
+  color: var(--red); padding: 3px 10px; border-radius: 100px;
+  font-size: 0.7rem; font-weight: 700; letter-spacing: 0.06em;
+}
+.ks-feats { display: flex; flex-direction: column; gap: 12px; margin-top: 28px; }
+.kf {
+  display: flex; gap: 14px; align-items: flex-start;
+  padding: 16px; border-radius: 14px;
+  background: var(--black-2); border: 1px solid var(--border);
+  transition: border-color 0.2s;
+}
+.kf:hover { border-color: rgba(232,24,12,0.3); }
+.kf-ico { font-size: 1.2rem; flex-shrink: 0; margin-top: 1px; }
+.kf h4 { font-weight: 700; font-size: 0.88rem; margin-bottom: 3px; }
+.kf p { font-size: 0.8rem; color: var(--white-60); }
+.ks-num-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.kn {
+  background: var(--black-2); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 26px 20px; text-align: center;
+  transition: border-color 0.25s, transform 0.25s;
+}
+.kn:hover { border-color: rgba(232,24,12,0.35); transform: translateY(-4px); }
+.kn-n { font-weight: 800; font-size: 2.2rem; letter-spacing: -0.05em; color: var(--white); line-height: 1; }
+.kn-n span { color: var(--red); }
+.kn-l { font-size: 0.7rem; color: var(--white-60); margin-top: 5px; text-transform: uppercase; letter-spacing: 0.07em; }
